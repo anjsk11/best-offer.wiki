@@ -7,7 +7,7 @@
 ### 데이터베이스 설계
 * **[ERD (Entity Relationship Diagram)](ERD)**
 
-### 인터페이스 사양
+### REST API 설계
 * **[API 명세서 (API Specification)](API-Spec)**
 
 ---
