@@ -1,4 +1,4 @@
-# GitFlow & Commit Convention
+# GitFlow & 커밋 컨벤션
 
 ## GitFlow (단순화)
 - **main**: 제품으로 출시될 수 있는 상태의 브랜치
@@ -6,7 +6,7 @@
 - **feat/**: 새로운 기능을 개발하는 브랜치 (예: `feat/bid-system`)
 - **fix/**: 버그를 수정하는 브랜치
 
-## Commit Message 규칙
+## Commit 메세지 규칙
 `type: subject` 형식을 따르며, 영어 또는 한글로 명확하게 작성합니다.
 
 | Type | Description |
