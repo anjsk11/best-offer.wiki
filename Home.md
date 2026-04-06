@@ -1,5 +1,5 @@
 ### 개발 규칙 및 에티켓
-* **[GitFlow & 커밋 컨벤션](Git-Convention)**
+* **[GitFlow & 커밋 컨벤션](Git-컨벤션)**
 
 ### 요구사항 및 유스케이스
 * **[유스케이스(Use Case)](Use-Case)**
