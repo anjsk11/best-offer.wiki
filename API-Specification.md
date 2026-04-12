@@ -11,6 +11,7 @@
 | **경매 등록** | `POST` | `/api/v1/auctions` | 제목, 설명, 시작가, 마감시간 등록 | USER, ADMIN |
 | **경매 목록 조회** | `GET` | `/api/v1/auctions` | 전체 경매 리스트 조회 (페이징) | 전체 |
 | **경매 상세 조회** | `GET` | `/api/v1/auctions/{id}` | 특정 경매 상세 내용 확인 | 전체 |
+| **경매 수정** | `PATCH` | `/api/v1/auctions/{id}` | 제목/설명 수정 (금액/시간 불가) | 소유자 |
 | **경매 삭제** | `DELETE` | `/api/v1/auctions/{id}` | 경매를 `DELETED` 상태로 변경 | 소유자 또는 ADMIN |
 
 ## 3. 입찰 관련 (Bid API)
