@@ -8,7 +8,7 @@
 * **[ERD (Entity Relationship Diagram)](ERD)**
 
 ### REST API 설계
-* **[API 명세서 (API Specification)](API-Spec)**
+* **[API 명세서 (API Specification)](API-Specification)**
 
 ---
 > **Note:** 내용은 개발 진행 상황에 따라 지속적으로 업데이트 및 수정됩니다.
