@@ -1,1 +1,1 @@
-<img width="1198" height="429" alt="erd" src="https://github.com/user-attachments/assets/799325ad-169b-46e2-91a8-c22553fe545e" />
+<img width="1080" height="690" alt="best-offer" src="https://github.com/user-attachments/assets/1d1d3bbc-7752-4f14-90bc-e102fc7421c8" />
